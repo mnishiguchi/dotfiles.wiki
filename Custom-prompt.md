@@ -3,7 +3,7 @@
 - https://stackoverflow.com/questions/5379986/why-doesnt-my-bash-prompt-update
 - [`GIT_PS1_SHOWDIRTYSTATE=1`](https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh#L38)
 
-```
+```bash
 # ANSI codes
 BLACK="\[\e[0;30m\]"
 RED="\[\e[0;31m\]"
