@@ -1,4 +1,3 @@
-For some reason, `__git_ps1` won't work when variables are used.
 
 ```
 # ANSI codes
@@ -22,8 +21,5 @@ END_COLOR="\[\e[0m\]"
 
 # Custom prompt
 source ~/.git-prompt.sh
-# PS1='[\u@\h \W$(__git_ps1 " (%s)")]\$ '
-# PS1="$BROWN\u$END_COLOR@$GREEN\h$END_COLOR:$LIGHT_BLUE\w$END_COLOR$GRAY$(__git_ps1)\n\$ "
-# PS1="$BROWN\u$END_COLOR@$LIGHT_BLUE\h$END_COLOR:$GREEN\w$END_COLOR$LIGHT_GRAY $(__git_ps1)\n\$ "
-PS1='\[\e[1;33m\]\u\[\e[0m\]@\[\e[1;34m\]\h\[\e[0m\]:\[\e[1;32m\]\w\[\e[0m\]\[\e[0;37m\]$(__git_ps1)\n\$ '
+PS1="${YELLOW}\u${END_COLOR}@${LIGHT_BLUE}\h${END_COLOR}:${LIGHT_GREEN}\w${END_COLOR}${LIGHT_GRAY}\$(__git_ps1)\n\$ "
 ```
