@@ -1,6 +1,7 @@
 - [git-prompt.sh](https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh)
 - https://github.com/bobthecow/git-flow-completion/wiki/Install-Bash-git-completion
 - https://stackoverflow.com/questions/5379986/why-doesnt-my-bash-prompt-update
+- https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh#L38
 
 ```
 # ANSI codes
@@ -22,7 +23,8 @@ LIGHT_CYAN="\[\e[1;36m\]"
 WHITE="\[\e[1;37m\]"
 END_COLOR="\[\e[0m\]"
 
-# Custom prompt
 source ~/.git-prompt.sh
+[ -f /usr/local/etc/bash_completion ] && . /usr/local/etc/bash_completion
+GIT_PS1_SHOWDIRTYSTATE=1
 PS1="${YELLOW}\u${END_COLOR}@${LIGHT_BLUE}\h${END_COLOR}:${LIGHT_GREEN}\w${END_COLOR}${LIGHT_GRAY}\$(__git_ps1)\n\$ "
 ```
