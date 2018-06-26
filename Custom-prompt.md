@@ -1,7 +1,7 @@
 - [git-prompt.sh](https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh)
 - https://github.com/bobthecow/git-flow-completion/wiki/Install-Bash-git-completion
 - https://stackoverflow.com/questions/5379986/why-doesnt-my-bash-prompt-update
-- https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh#L38
+- [`GIT_PS1_SHOWDIRTYSTATE=1`](https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh#L38)
 
 ```
 # ANSI codes
