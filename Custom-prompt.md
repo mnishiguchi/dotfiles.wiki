@@ -1,3 +1,4 @@
+- https://stackoverflow.com/questions/5379986/why-doesnt-my-bash-prompt-update
 
 ```
 # ANSI codes
