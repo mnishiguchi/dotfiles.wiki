@@ -1,5 +1,5 @@
 - [git-prompt.sh](https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh)
-- [git-completion.bash](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash)
+- https://github.com/bobthecow/git-flow-completion/wiki/Install-Bash-git-completion
 - https://stackoverflow.com/questions/5379986/why-doesnt-my-bash-prompt-update
 
 ```
