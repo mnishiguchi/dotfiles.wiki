@@ -27,4 +27,5 @@ source ~/.git-prompt.sh
 [ -f /usr/local/etc/bash_completion ] && . /usr/local/etc/bash_completion
 GIT_PS1_SHOWDIRTYSTATE=1
 PS1="${YELLOW}\u${END_COLOR}@${LIGHT_BLUE}\h${END_COLOR}:${LIGHT_GREEN}\w${END_COLOR}${LIGHT_GRAY}\$(__git_ps1)\n\$ "
+# PS1="${YELLOW}\u${END_COLOR}:${LIGHT_CYAN}\w${END_COLOR}${LIGHT_GRAY}\$(__git_ps1)\$ "
 ```
